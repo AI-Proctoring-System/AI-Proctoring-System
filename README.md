@@ -8,6 +8,25 @@
 A full-stack platform that lets companies run secure online assessments (coding tests, MCQs, aptitude tests) from anywhere, while an AI proctoring pipeline verifies candidate identity, checks the exam environment, monitors behaviour throughout the exam, and produces a single explainable **Low / Medium / High** risk report — cutting the need for live human invigilators and the false-positive alerts common in existing tools.
 
 ---
+## 🔗 Project Repositories
+
+### 🤖 AI Module
+
+AI and computer vision components responsible for automated examination proctoring.
+
+[View AI Repository](https://github.com/AI-Proctoring-System/AI-Proctoring_AI)
+
+### ⚙️ Backend
+
+NestJS backend responsible for APIs, authentication, examinations, users, results, and proctoring events.
+
+[View Backend Repository](https://github.com/AI-Proctoring-System/AI-Proctoring_Backend)
+
+### 🖥️ Frontend
+
+Next.js frontend containing the student, teacher, and admin portals, examination interface, and monitoring dashboard.
+
+[View Frontend Repository](https://github.com/AI-Proctoring-System/AI-Proctoring_Frontend)
 
 ## Table of Contents
 
